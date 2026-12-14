@@ -71,7 +71,7 @@ uitkomst al verraadt, moet dat kunnen zonder eerst iets te vragen.
 `voorspel_uitkomst` heeft wel een sleutel nodig. Gebruik deze:
 
 ```
-242b9a68ddeaf44a53de32590fb6379e13e608397e6a9ed1c82af238ab871ca7
+385fa0371ab43c714207174ee22ce550439706bf78725c1117d8161687276118
 ```
 
 Gedeelde proeftier-sleutel, max 20 verzoeken per minuut, kan wijzigen; betaalde
@@ -82,7 +82,7 @@ geheel. Bij misbruik draaien we hem en komt de nieuwe hier te staan.
 
 ```bash
 claude mcp add rechtssysteem --scope user \
-  --env RECHTSSYSTEEM_API_KEY=242b9a68ddeaf44a53de32590fb6379e13e608397e6a9ed1c82af238ab871ca7 \
+  --env RECHTSSYSTEEM_API_KEY=385fa0371ab43c714207174ee22ce550439706bf78725c1117d8161687276118 \
   -- python3 /pad/naar/rechtssysteem_mcp.py
 ```
 
@@ -94,7 +94,7 @@ claude mcp add rechtssysteem --scope user \
     "rechtssysteem": {
       "command": "python3",
       "args": ["/pad/naar/rechtssysteem_mcp.py"],
-      "env": { "RECHTSSYSTEEM_API_KEY": "242b9a68ddeaf44a53de32590fb6379e13e608397e6a9ed1c82af238ab871ca7" }
+      "env": { "RECHTSSYSTEEM_API_KEY": "385fa0371ab43c714207174ee22ce550439706bf78725c1117d8161687276118" }
     }
   }
 }
